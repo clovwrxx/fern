@@ -36,7 +36,7 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ],
-    "category": "Network",
+    "category": "Utility",
     "shortDescription": "A quiet VPN client",
     "longDescription": "Fern is a VPN client: add a subscription, pick a peak, pull the slider and the fog clears.",
     "copyright": "GPL-3.0-or-later",
