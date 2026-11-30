@@ -1,2 +1,2 @@
 # fern.
-next-gen VPN client.
+next-gen vpn client.
