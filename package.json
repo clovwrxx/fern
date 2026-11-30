@@ -1,0 +1,23 @@
+{
+  "name": "fern",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5",
+    "@fontsource/playfair-display": "^5",
+    "@fontsource/space-grotesk": "^5",
+    "@fontsource/unbounded": "^5",
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "vite": "^5"
+  }
+}

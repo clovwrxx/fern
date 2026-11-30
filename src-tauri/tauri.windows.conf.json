@@ -1,0 +1,6 @@
+{
+  "bundle": {
+    "externalBin": ["binaries/fern-core"],
+    "resources": { "binaries/wintun.dll": "wintun.dll" }
+  }
+}

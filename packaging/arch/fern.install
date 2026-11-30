@@ -1,0 +1,8 @@
+post_install() {
+  # Lets the bundled core create the TUN device without running the app as root.
+  setcap cap_net_admin,cap_net_bind_service,cap_net_raw+ep /usr/bin/fern-core || true
+}
+
+post_upgrade() {
+  post_install
+}

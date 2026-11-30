@@ -1,0 +1,22 @@
+# Maintainer: clovwrxx
+# Binary package built from the GitHub release .deb. Also suitable for the AUR as "fern-bin".
+pkgname=fern-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Fern: a quiet VPN client powered by the Mihomo core"
+arch=('x86_64')
+url="https://github.com/clovwrxx/fern"
+license=('GPL-3.0-or-later')
+depends=('webkit2gtk-4.1' 'gtk3' 'libayatana-appindicator' 'openssl' 'libcap')
+provides=('fern')
+conflicts=('fern')
+install=fern.install
+options=('!strip')
+noextract=("Fern_${pkgver}_amd64.deb")
+source=("Fern_${pkgver}_amd64.deb::${url}/releases/download/v${pkgver}/Fern_${pkgver}_amd64.deb")
+sha256sums=('SKIP')
+
+package() {
+  bsdtar -xf "${srcdir}/Fern_${pkgver}_amd64.deb" -C "${srcdir}" data.tar.gz
+  bsdtar -xf "${srcdir}/data.tar.gz" -C "${pkgdir}"
+}
